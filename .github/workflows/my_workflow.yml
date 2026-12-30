@@ -1,0 +1,8 @@
+name: github-action-demo
+run-name: "Github Action demo"
+on: [pull_request]
+jobs:
+  demo_job_print_something:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo test123
