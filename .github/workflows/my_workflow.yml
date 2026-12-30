@@ -5,5 +5,6 @@ jobs:
   demo_job_print_something:
     runs-on: ubuntu-latest
     steps:
+      - run: echo test000
       - run: echo test123
       - run: echo test456
